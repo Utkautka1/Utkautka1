@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://utkautka1.github.io/"><img src="https://img.shields.io/badge/DimaSter%20%2B%20DimaSh-utkautka1.github.io-e06c38?style=for-the-badge&logo=rust&logoColor=e06c38&labelColor=24283b" alt="Landing page" /></a>
   <a href="https://dmitry-fullstack.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-dmitry--fullstack.vercel.app-7aa2f7?style=for-the-badge&logo=vercel&logoColor=1a1b26&labelColor=24283b" alt="Portfolio" /></a>
   <a href="https://gitea.com/Utkautka1"><img src="https://img.shields.io/badge/Gitea-Utkautka1-9ece6a?style=for-the-badge&logo=gitea&logoColor=9ece6a&labelColor=24283b" alt="Gitea" /></a>
   <a href="https://t.me/rooting_dev"><img src="https://img.shields.io/badge/Telegram-%40rooting__dev-7dcfff?style=for-the-badge&logo=telegram&logoColor=7dcfff&labelColor=24283b" alt="Telegram" /></a>
