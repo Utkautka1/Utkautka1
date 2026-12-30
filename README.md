@@ -15,9 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Utkautka1/DimaSter"><img src="https://img.shields.io/badge/Open_DimaSter-v2.3.2-7aa2f7?style=flat-square&labelColor=24283b" alt="DimaSter" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Utkautka1/DimaSh"><img src="https://img.shields.io/badge/Open_DimaSh-v0.6.2-9ece6a?style=flat-square&labelColor=24283b" alt="DimaSh" /></a>
+  <a href="https://github.com/Utkautka1/DimaSter"><img src="https://img.shields.io/github/v/release/Utkautka1/DimaSter?label=DimaSter&color=7aa2f7&labelColor=24283b&style=flat-square" alt="DimaSter release" /></a>
+  <a href="https://github.com/Utkautka1/DimaSter/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Utkautka1/DimaSter/ci.yml?branch=main&label=CI&labelColor=24283b&style=flat-square" alt="DimaSter CI" /></a>
+  <a href="https://github.com/Utkautka1/DimaSter/stargazers"><img src="https://img.shields.io/github/stars/Utkautka1/DimaSter?color=e0af68&labelColor=24283b&style=flat-square" alt="DimaSter stars" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Utkautka1/DimaSh"><img src="https://img.shields.io/github/v/release/Utkautka1/DimaSh?label=DimaSh&color=9ece6a&labelColor=24283b&style=flat-square" alt="DimaSh release" /></a>
+  <a href="https://github.com/Utkautka1/DimaSh/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Utkautka1/DimaSh/ci.yml?branch=main&label=CI&labelColor=24283b&style=flat-square" alt="DimaSh CI" /></a>
+  <a href="https://github.com/Utkautka1/DimaSh/stargazers"><img src="https://img.shields.io/github/stars/Utkautka1/DimaSh?color=e0af68&labelColor=24283b&style=flat-square" alt="DimaSh stars" /></a>
 </p>
 
 ### Benchmarks
